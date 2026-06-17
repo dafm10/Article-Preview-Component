@@ -105,6 +105,12 @@ body {
   background-color: var(--grey-900);
   bottom: 0;
 
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.3s ease,
+    visibility 0.3s ease;
+
   .share-content {
     display: flex;
     justify-content: space-between;
@@ -129,13 +135,14 @@ body {
   }
 }
 
-.share-show-mobile {
-  display: none;
+.share-container.share-show-mobile {
+  opacity: 1;
+  visibility: visible;
 }
 
-.arrow {
+/* .share-show-mobile {
   display: none;
-}
+} */
 
 /* BREAKPOINT TABLET */
 @media (min-width: 48rem) {
@@ -197,7 +204,8 @@ body {
   }
 
   .text-container {
-    margin: 2.5625rem 2.25rem 2.5625rem 0;
+    margin: var(--spacing-400) 2.25rem 2.5625rem 0;
     width: 22.8125rem;
+    gap: var(--spacing-300);
   }
 }
