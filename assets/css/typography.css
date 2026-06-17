@@ -1,0 +1,30 @@
+.textPreset-1 {
+  font-size: 1.25rem; /* 20px */
+  line-height: 130%;
+  letter-spacing: 0.25px;
+  font-weight: 900;
+  color: var(--grey-900);
+}
+
+.textPreset-2M {
+  font-size: 0.8125rem; /* 13px */
+  line-height: 140%;
+  letter-spacing: 0.12%;
+  font-weight: 500;
+}
+
+.textPreset-2B {
+  font-size: 0.8125rem; /* 13px */
+  line-height: 140%;
+  letter-spacing: 0.12%;
+  font-weight: bold;
+  color: var(--grey-900);
+}
+
+.textPreset-3 {
+  font-size: 0.8125rem; /* 13px */
+  line-height: 140%;
+  letter-spacing: 25%;
+  font-weight: 500;
+  color: var(--grey-400);
+}

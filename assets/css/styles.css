@@ -1,0 +1,203 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap");
+
+body {
+  font-family: "Manrope", sans-serif;
+  background-color: var(--grey-200);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-x: hidden;
+}
+
+.main-container {
+  width: 20.4375rem;
+  height: 33.625rem;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-400);
+  background-color: var(--white);
+  border-radius: 0.625rem;
+  /* overflow: hidden; */
+  position: relative;
+}
+
+.image-top-container {
+  width: 100%;
+  height: 12.5rem;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+.text-container {
+  margin: 0 var(--spacing-400) 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-600);
+}
+
+.text-block {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-300);
+
+  .text-block-description {
+    color: var(--grey-500);
+  }
+}
+
+.button-group {
+  width: 100%;
+  height: fit-content;
+  display: flex;
+  justify-content: space-between;
+  gap: var(--spacing-800);
+
+  .profile-date {
+    width: 7.125rem;
+    display: flex;
+    align-content: center;
+    gap: var(--spacing-200);
+  }
+
+  img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+  }
+
+  .profile-content {
+    display: flex;
+    flex-direction: column;
+
+    .profile-date {
+      color: var(--grey-400);
+    }
+  }
+}
+
+.share-btn {
+  width: 2rem;
+  height: 2rem;
+  background-color: var(--grey-200);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+
+  img {
+    width: 0.9375rem;
+    height: 0.8125rem;
+  }
+}
+
+.share-container {
+  position: absolute;
+  width: 100%;
+  height: 4.75rem;
+  padding: var(--spacing-200) var(--spacing-400);
+  display: flex;
+  align-items: center;
+  background-color: var(--grey-900);
+  bottom: 0;
+
+  .share-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--spacing-800);
+
+    .group1 {
+      display: flex;
+      gap: var(--spacing-300);
+    }
+
+    .social-icons {
+      display: flex;
+      justify-content: space-between;
+      gap: var(--spacing-200);
+
+      img {
+        width: 24px;
+        height: 20px;
+      }
+    }
+  }
+}
+
+.share-show-mobile {
+  display: none;
+}
+
+.arrow {
+  display: none;
+}
+
+/* BREAKPOINT TABLET */
+@media (min-width: 48rem) {
+  .main-container {
+    width: 38rem;
+    height: 21.625rem;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .image-top-container {
+    width: 14.3125rem;
+    height: 100%;
+  }
+
+  .text-container {
+    margin: 2.5625rem 2.25rem 2.5625rem 0;
+    width: 19.4375rem;
+  }
+
+  .share-container {
+    width: 15.5rem;
+    height: 3.5rem;
+    border-radius: 10px;
+    z-index: 10;
+    right: -60px;
+    bottom: 90px;
+  }
+
+  #share-btn-float {
+    display: none;
+  }
+
+  .share-container::after {
+    content: "";
+    position: absolute;
+    top: 100%; /* justo debajo del tooltip */
+    right: 100px; /* alineado con el botón */
+    width: 0;
+    height: 0;
+    border-left: 12px solid transparent;
+    border-right: 12px solid transparent;
+    border-top: 12px solid var(--grey-900);
+  }
+}
+
+/* BREAKPOINT DESKTOP */
+@media (min-width: 90rem) {
+  .main-container {
+    width: 45.625rem;
+    height: 17.5rem;
+    gap: var(--spacing-500);
+  }
+
+  .image-top-container {
+    width: 17.8125rem;
+    height: 100%;
+  }
+
+  .text-container {
+    margin: 2.5625rem 2.25rem 2.5625rem 0;
+    width: 22.8125rem;
+  }
+}
